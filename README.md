@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:0891B2&height=220&section=header&text=JIAYU%20LOU&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%7C%20Backend%20%26%20AI%20Systems&descSize=18&descAlignY=60&animation=fadeIn"/>
+![Header](https://capsule-render.vercel.app/api?type=venom&height=250&color=0:0D1117,100:00D9FF&text=JIAYU%20LOU&fontSize=65&fontColor=FFFFFF&stroke=00D9FF&strokeWidth=1)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&pause=1200&color=22D3EE&center=true&vCenter=true&width=700&lines=Building+Scalable+Backend+Systems;Engineering+Secure+Software;Exploring+AI+Agents+%26+Automation;Always+Learning.+Always+Building.)](https://git.io/typing-svg)
 
